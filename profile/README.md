@@ -38,6 +38,8 @@ Packages on npm: [`@robbie-brain/contracts`](https://www.npmjs.com/org/robbie-br
 
 How the system is built, from the database to the clients, is described in [`ARCHITECTURE.md`](https://github.com/The-Positronic-Brain/.github/blob/main/profile/ARCHITECTURE.md).
 
+How every client looks and reads the same is described in [`DESIGN.md`](https://github.com/The-Positronic-Brain/.github/blob/main/profile/DESIGN.md).
+
 ## Status
 
 Early and moving. The core path is built and tested end to end, and measured against public memory benchmarks; a paper describing the architecture and the measurements is in preparation. Expect interfaces to change before 1.0. Not every repository above is public yet.
